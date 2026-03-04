@@ -27,3 +27,20 @@ updated_at | TIMESTAMP | The timestamp for the last update user made | AUTO_UPDA
 
 <p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Times; min-height: 18.0px"><span style="letter-spacing: -0.1px"></span><br></p>
 <br class="Apple-interchange-newline">
+
+Booking system
+<p style="margin: 1.1px 0.0px 1.6px 1.1px; font: 16.0px Times; color: #45b53e; min-height: 19.0px"><span style="letter-spacing: -0.1px"><b></b></span><br></p>
+
+Field name | Data type | Description | Validation rules/ constraints | Example
+-- | -- | -- | -- | --
+booking_id | INT | Unique identifier for each booking | PRIMARY KEY, AUTO_INCREMENT | 106
+user_id | INT | This links the booking to a registered user | FOREIGN KEY | 102
+service_type | ENUM | The type of services that can be booked (solar panel and EV charger installations or consultation s) | NOT NULL, must be one of the services in the dropdown | consultatio ns
+booking_dat e | DATE | The date of the scheduled service | NOT NULL, must be a valid date (yyyy:mm:dd) | 2025-04-05
+booking_tim e | TIME | The time of the scheduled service | NOT NULL, must be a valid time (hh: mm: ss) | 14:27:00
+booking_stat us | ENUM | The status of the booking | Must be one of: ’pending’, ’cancelled or ‘confirmed’ | Confirmed
+created_at | TIMESTA MP | The timestamp of when the booking was made | DEFAULT CURRENT_TIMESTA MP | 2025-03-13 10:48:00
+
+
+<p style="margin: 5.8px 0.0px 0.0px 0.0px; font: 14.0px Times; min-height: 18.0px"><span style="letter-spacing: -0.1px"></span><br></p>
+<br class="Apple-interchange-newline">
