@@ -67,3 +67,14 @@ Hover effects:
 
 
 Images of the designs:
+
+<img width="1435" height="652" alt="Screenshot 2026-03-04 at 13 52 02" src="https://github.com/user-attachments/assets/11deef8a-466b-43ec-939b-ad9c97d075c5" />
+<img width="1416" height="648" alt="Screenshot 2026-03-04 at 13 53 36" src="https://github.com/user-attachments/assets/d16812d7-e9ca-4fb5-af2a-dd926c0ccf70" />
+<img width="1387" height="649" alt="Screenshot 2026-03-04 at 13 54 20" src="https://github.com/user-attachments/assets/1d468418-af55-40df-8925-dbbfd3288bfe" />
+<img width="1388" height="613" alt="Screenshot 2026-03-04 at 13 55 05" src="https://github.com/user-attachments/assets/61d1f8f1-1a50-4d5a-a953-59a24b8d2c6a" />
+<img width="1401" height="626" alt="Screenshot 2026-03-04 at 13 56 46" src="https://github.com/user-attachments/assets/a622faca-e5cc-4b7c-b73b-399d48039e09" />
+<img width="1393" height="614" alt="Screenshot 2026-03-04 at 13 57 29" src="https://github.com/user-attachments/assets/e5409ac2-5ea7-4ddf-a2d2-d1a2df7dcd12" />
+<img width="1396" height="653" alt="Screenshot 2026-03-04 at 13 59 07" src="https://github.com/user-attachments/assets/2db3e23c-fb5f-4cc3-aae6-44950de798d5" />
+<img width="988" height="602" alt="Screenshot 2026-03-04 at 14 01 15" src="https://github.com/user-attachments/assets/212fac7d-ee7c-45f4-bd46-02084eaef334" />
+<img width="892" height="513" alt="Screenshot 2026-03-04 at 14 01 45" src="https://github.com/user-attachments/assets/783e0890-76a2-4fad-a9b7-18e3bd9e785d" />
+
