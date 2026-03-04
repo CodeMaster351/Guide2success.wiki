@@ -44,3 +44,26 @@ created_at | TIMESTA MP | The timestamp of when the booking was made | DEFAULT C
 
 <p style="margin: 5.8px 0.0px 0.0px 0.0px; font: 14.0px Times; min-height: 18.0px"><span style="letter-spacing: -0.1px"></span><br></p>
 <br class="Apple-interchange-newline">
+
+
+Example for visual interface design layout will be:
+
+This section covers the key visual elements of the proposed website such as the colour scheme, fonts and overall layout. The goal is to create a design that is not only visually appealing but also user friendly, helping the website meet its purpose, by focusing on a clean and modern style with easy-to-follow design principals. The aim is to make sure that the site is both attractive and easy to use, these visual choices are carefully made to complement the websites functionality and improve the overall user experience.
+
+
+Homepage
+Colour schemes, fonts and text sizes:
+Main colours:
+	•	Green (background for the navigation bar and footer)
+	•	black (text)
+	•	another shade of green for the buttons Fonts:
+	•	Roboto for regular text
+	•	Roboto bold for the bold text in wireframe Text sizes:
+	•	Headings will use larger sizes for prominence
+	•	Body text in standard size for readability
+Hover effects:
+	•	Buttons: background colour will lighten on hover to provide subtle visual feedback
+	•	Links: links will change colour to a lighter shade on hover to enhance interactivity
+
+
+Images of the designs:
