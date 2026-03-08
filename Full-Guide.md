@@ -54,73 +54,49 @@ User error |   |  
 Context-specific |   |  
 
 
-<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #00b050"><b>4.3 Lessons Learned</b></p>
-<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Reflect on the development process:</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #00b050"><b>4. Regulatory and Legal Considerations</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Identify relevant regulations and explain how your solution will address:</p>
 <ul style="list-style-type: disc">
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">What went well?</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">What would you do differently next time?</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">What skills would you like to develop further?</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">GDPR/data protection (if handling personal data)</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Accessibility requirements</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Industry standards relevant to the scenario</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Copyright/intellectual property (for assets you might use)</li>
+</ul>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115; min-height: 14.0px"><br></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Space for your proposal:</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">[You may use additional pages as needed - ensure your work is clearly structured with headings]</p>
+<p style="margin: 24.0px 0.0px 24.0px 0.0px; font: 12.0px Times; color: #0f1115; min-height: 14.0px"><br></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Times; color: #ff0000"><span style="font: 16.5px Times; color: #0f1115"><b></b></span><b>Activity A(ii): Business Context (Part 2)</b></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Times; color: #0f1115"><b>Time allocation: As advised by your tutor</b></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Times; color: #0f1115"><b>Task Overview</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">You must demonstrate your understanding of the business context by defining key project metrics and acceptance criteria.</p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Your task</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Add to your proposal document by defining:</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #00b050"><b>1. Functional Requirements</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">List at least&nbsp;<b>8 functional requirements</b>&nbsp;for the system. These should describe WHAT the system must do.</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Example format:</p>
+<p style="margin: 5.0px 0.0px 5.0px 0.0px; font: 12.0px Times; color: #0f1115">FR1: The system shall allow users to register for an account using an email address and password.<br>
+FR2: The system shall [continue...]</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #00b050"><b>2. Non-Functional Requirements</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">List at least&nbsp;<b>5 non-functional requirements</b>. These should describe HOW the system should perform.</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Example format:</p>
+<p style="margin: 5.0px 0.0px 5.0px 0.0px; font: 12.0px Times; color: #0f1115">NFR1: The system shall have a page load time of under 2 seconds on a standard 4G connection.<br>
+NFR2: The system shall [continue...]</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #00b050"><span style="text-decoration: underline"><b>3. Key Performance Indicators (KPIs)</b></span></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Define&nbsp;<b>at least 3 KPIs</b>&nbsp;that will measure the success of the solution. These should be specific and measurable.</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Example:</p>
+<p style="margin: 5.0px 0.0px 5.0px 0.0px; font: 12.0px Times; color: #0f1115">KPI 1: User registration conversion rate - at least 40% of visitors who start the registration process complete it.</p>
+<p style="margin: 5.0px 0.0px 5.0px 0.0px; font: 12.0px Times; color: #0f1115; min-height: 14.0px"><br></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #00b050"><b>4. User Acceptance Criteria</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">For&nbsp;<b>three key features</b>&nbsp;(as appropriate to your scenario), define clear acceptance criteria that can be tested.</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Example:</p>
+<p style="margin: 5.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Feature: User Registration</p>
+<ul style="list-style-type: disc">
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Given a user is on the registration page</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">When they enter valid details and click submit</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Then their account is created and they are logged in</li>
 </ul>
 <p style="margin: 24.0px 0.0px 24.0px 0.0px; font: 12.0px Times; color: #0f1115; min-height: 14.0px"><br></p>
-<p style="margin: 24.0px 0.0px 24.0px 0.0px; font: 12.0px Times; color: #0f1115; min-height: 14.0px"><br></p>
-<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #ff0000"><b>Section 5: Conclusion</b></p>
-<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Summarise your evaluation with:</p>
-<ul style="list-style-type: disc">
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Overall assessment of the Functional Prototype</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Key strengths</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Main areas for improvement</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Final recommendations</li>
-</ul>
-<p style="margin: 24.0px 0.0px 24.0px 0.0px; font: 12.0px 'Times New Roman'; min-height: 15.0px"><br></p>
-<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 18.0px Times; color: #0070c0"><b>End of Task 3</b></p>
-<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Check your work before proceeding:</b></p>
-<ul style="list-style-type: disc">
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you created two distinct questionnaires?</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you gathered feedback from at least 4 people (2 per audience)?</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you analysed and presented the feedback?</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you completed all sections of the evaluation report?</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you embedded evidence from your feedback?</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you proposed justified future developments?</li>
-</ul>
-<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'"></p>
-<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 18.0px Times; color: #0f1115"><b>Submission Checklist</b></p>
-<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Use this checklist to ensure you have completed all required components before submission:</p>
-<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 16.5px Times; color: #0f1115"><b>Task 1: Proposal and Design</b></p>
-<ul style="list-style-type: disc">
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Problem identification and decomposition</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Proposed solution description</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Risk analysis table</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Regulatory considerations</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Functional requirements (minimum 8)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Non-functional requirements (minimum 5)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">KPIs (minimum 3)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">User acceptance criteria (for 3 features)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Visual designs for at least 4 pages (with annotations)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Algorithms for 3 processes</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Data dictionary (minimum 3 entities)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Entity Relationship Diagram</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Error handling table</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Test strategy document</li>
-</ul>
-<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 16.5px Times; color: #0f1115"><b>Task 2: Development</b></p>
-<ul style="list-style-type: disc">
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">All code files (organised)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Database file/schema</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Screenshots/video of working Functional Prototype</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Development log (minimum 5 entries)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Test log (minimum 15 test cases)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Bug tracking evidence</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Regression testing example</li>
-</ul>
-<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 16.5px Times; color: #0f1115"><b>Task 3: Feedback and Evaluation</b></p>
-<ul style="list-style-type: disc">
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Non-technical questionnaire</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Technical questionnaire</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Feedback plan</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Feedback analysis with charts/quotes</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Priority issues table</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Evaluation report (all sections)</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Evidence of feedback integration</li>
-<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Future iteration rationale</li>
-</ul>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Space for your business context definitions:</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">[Continue on additional pages as needed]</p>
 <br class="Apple-interchange-newline">
