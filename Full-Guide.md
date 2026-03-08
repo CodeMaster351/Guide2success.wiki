@@ -100,3 +100,84 @@ NFR2: The system shall [continue...]</p>
 <p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Space for your business context definitions:</b></p>
 <p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">[Continue on additional pages as needed]</p>
 <br class="Apple-interchange-newline">
+
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 16.5px Times; color: #ff0000"><b>Activity B(i): Visual/Interface Design</b></p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Time allocation: As advised by your tutor</b></p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Task Overview</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">You must create visual designs for the key pages of your solution.</p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Your task</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Produce designs for the key pages/screens relevant to your scenario (minimum 4 pages). For each design, you should demonstrate:</p>
+<ul style="list-style-type: disc">
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Layout and white space</b>&nbsp;- clean, uncluttered design</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Visual hierarchy</b>&nbsp;- guiding the user's attention to key elements</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Common conventions</b>&nbsp;- following expected patterns (navigation at top, etc.)</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Consistency</b>&nbsp;- fonts, colours, and styling across pages</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Accessibility considerations</b>&nbsp;- colour contrast, readable text</li>
+</ul>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">You may create:</p>
+<ul style="list-style-type: disc">
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Hand-drawn wireframes (scanned/photographed)</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Digital wireframes (using any software)</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">High-fidelity mock-ups (if time permits)</li>
+</ul>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Each design should include&nbsp;<b>annotations</b>&nbsp;explaining your design choices.</p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 16.5px Times; color: #0f1115"><b></b></p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 16.5px Times; color: #ff0000"><b>Activity B(ii): Algorithm Design</b></p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Time allocation: As advised by your tutor</b></p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Task Overview</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">You must design the algorithms for key processes in your solution.</p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Your task</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Create algorithms for&nbsp;<b>three key processes</b>&nbsp;relevant to your scenario.</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">For each algorithm, you must clearly show:</p>
+<ul style="list-style-type: disc">
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Inputs</b>&nbsp;- what data is required</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Processes</b>&nbsp;- the steps/decisions</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Outputs</b>&nbsp;- what results are produced</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Error handling</b>&nbsp;- what happens if something goes wrong</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Validation</b>&nbsp;- checking that inputs are valid</li>
+</ul>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">You may use:</p>
+<ul style="list-style-type: disc">
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Flowcharts (using correct symbols)</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Pseudocode</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Structured English</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">A combination of methods</li>
+</ul>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'"></p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 16.5px Times; color: #ff0000"><b>Activity B(iii): Data Requirements</b></p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Time allocation: As advised by your tutor</b></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Task Overview</b></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">You must design the data structure for your solution.</p>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 15.0px Times; color: #0f1115"><b>Your task</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Create a data design that includes:</p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #00b050"><b>1. Data Dictionary</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Create a table showing the main data entities and their attributes:</p>
+
+Entity | Field Name | Data Type | Constraints | Description
+-- | -- | -- | -- | --
+[Entity 1] |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+[Entity 2] |   |   |   |  
+  |   |   |   |  
+[Entity 3] |   |   |   |  
+  |   |   |   |  
+
+
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #00b050"><b>4. Test Traceability</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115">Explain how you will ensure tests link back to requirements:</p>
+<ul style="list-style-type: disc">
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">How will you track which requirements have been tested?</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">How will you document test results?</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">How will you handle bugs when found?</li>
+</ul>
+<p style="margin: 24.0px 0.0px 12.0px 0.0px; font: 18.0px Times; color: #0f1115"><b>End of Task 1</b></p>
+<p style="margin: 12.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #0f1115"><b>Check your work before proceeding:</b></p>
+<ul style="list-style-type: disc">
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you completed all sections of the proposal?</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you defined functional and non-functional requirements?</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you created designs for at least four pages?</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you completed three algorithms?</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you completed the data dictionary and ERD?</li>
+<li style="margin: 5.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0f1115">Have you created a test strategy?</li>
+</ul>
