@@ -2,6 +2,7 @@
 🔗 1. DATABASE (phpMyAdmin)
 Create a database: glh
 Users table:
+
 CREATE TABLE users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     first_name VARCHAR(50),
@@ -9,14 +10,19 @@ CREATE TABLE users (
     email VARCHAR(100),
     password VARCHAR(255)
 );
+
 Products table:
+
 CREATE TABLE products (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100),
     price DECIMAL(5,2),
     stock INT
 );
+
 🔌 2. DATABASE CONNECTION (config.php)
+
+
 <?php
 $conn = new mysqli("localhost", "root", "", "glh");
 
@@ -24,8 +30,12 @@ if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
 ?>
+
+
 🧭 3. NAVBAR (header.php)
 Matches your green header design:
+
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -45,7 +55,11 @@ Matches your green header design:
         <a href="dashboard.php">Dashboard</a>
     </div>
 </div>
+
+
 🧾 4. FOOTER (footer.php)
+
+
 <div class="footer">
     <p>Help centre | Contact us | About us</p>
     <p>Privacy policy | Terms and conditions | Accessibility</p>
@@ -53,8 +67,12 @@ Matches your green header design:
 
 </body>
 </html>
+
+
 🎨 5. CSS (style.css)
 Simple + matches your blue/green design:
+
+
 body {
     font-family: Arial;
     margin: 0;
@@ -126,7 +144,11 @@ button {
     padding: 10px;
     margin-top: 20px;
 }
+
+
 🏠 6. HOMEPAGE (index.php)
+
+
 <?php include 'header.php'; ?>
 
 <div class="container">
@@ -158,8 +180,12 @@ Matches your grid design:
 </div>
 
 <?php include 'footer.php'; ?>
+
+
 🔐 8. REGISTER PAGE (register.php)
 Matches your design:
+
+
 <?php include 'header.php'; ?>
 <?php include 'config.php'; ?>
 
@@ -188,7 +214,11 @@ Matches your design:
 </div>
 
 <?php include 'footer.php'; ?>
+
+
 🔑 9. LOGIN PAGE (login.php)
+
+
 <?php include 'header.php'; ?>
 <?php include 'config.php'; ?>
 
@@ -219,8 +249,12 @@ Matches your design:
 </div>
 
 <?php include 'footer.php'; ?>
+
+
 🛒 10. CHECKOUT PAGE (checkout.php)
 Matches your design:
+
+
 <?php include 'header.php'; ?>
 
 <div class="container">
@@ -234,8 +268,12 @@ Matches your design:
 </div>
 
 <?php include 'footer.php'; ?>
+
+
 📊 11. DASHBOARD (dashboard.php)
 Matches your first image exactly:
+
+
 <?php include 'header.php'; ?>
 
 <div class="container">
